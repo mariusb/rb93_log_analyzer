@@ -1,0 +1,198 @@
+{
+  "per_process": {
+    "AddressBookSourceSync": 14,
+    "imagent": 4,
+    "secd": 16,
+    "ksfetch": 8,
+    "SpotlightNetHelper": 3,
+    "GPUToolsAgent": 1,
+    "mds": 1,
+    "syslogd": 12,
+    "com.apple.CDScheduler": 39,
+    "wirelessproxd": 5,
+    "UserEventAgent": 23,
+    "com.apple.WebKit.Networking": 2,
+    "iconservicesagent": 20,
+    "locationd": 60,
+    "CrashReporterSupportHelper": 1,
+    "GoogleSoftwareUpdateAgent": 21,
+    "garcon": 2,
+    "VDCAssistant": 1,
+    "netbiosd": 3,
+    "cloudd": 5,
+    "Preview": 5,
+    "cdpd": 4,
+    "com.apple.ncplugin.weather": 2,
+    "com.apple.cts": 166,
+    "Mail": 4,
+    "com.apple.AddressBook.InternetAccountsBridge": 59,
+    "TCIM": 1,
+    "com.apple.SecurityServer": 3,
+    "Dropbox": 4,
+    "configd": 24,
+    "loginwindow": 2,
+    "com.apple.AddressBook.ContactsAccountsService": 2,
+    "Dock": 14,
+    "corecaptured": 158,
+    "taskgated": 1,
+    "AirPlayUIAgent": 1,
+    "symptomsd": 33,
+    "QQ": 75,
+    "com.apple.WebKit.WebContent": 60,
+    "pkd": 1,
+    "quicklookd": 14,
+    "com.apple.ncplugin.WorldClock": 1,
+    "ChromeExistion": 6,
+    "CalendarAgent": 10,
+    "com.apple.geod": 3,
+    "Safari": 31,
+    "WindowServer": 38,
+    "blued": 10,
+    "CommCenter": 1,
+    "identityservicesd": 7,
+    "mDNSResponder": 9,
+    "NeteaseMusic": 1,
+    "hidd": 1,
+    "ntpd": 8,
+    "mdworker": 1,
+    "networkd": 43,
+    "SCIM": 1,
+    "sharingd": 32,
+    "WeChat": 13,
+    "QuickLookSatellite": 3,
+    "kernel": 775
+  },
+  "per_hostname": {
+    "calvisitor-10-105-163-28": 2,
+    "calvisitor-10-105-160-181": 6,
+    "calvisitor-10-105-161-225": 14,
+    "calvisitor-10-105-162-138": 1,
+    "calvisitor-10-105-163-202": 134,
+    "calvisitor-10-105-163-253": 26,
+    "calvisitor-10-105-160-205": 25,
+    "calvisitor-10-105-162-175": 4,
+    "authorMacBook-Pro": 540,
+    "calvisitor-10-105-162-98": 7,
+    "calvisitor-10-105-162-32": 26,
+    "calvisitor-10-105-160-47": 6,
+    "calvisitor-10-105-160-37": 11,
+    "calvisitor-10-105-163-10": 33,
+    "calvisitor-10-105-162-211": 3,
+    "calvisitor-10-105-160-210": 8,
+    "calvisitor-10-105-160-184": 38,
+    "calvisitor-10-105-163-147": 5,
+    "calvisitor-10-105-162-108": 4,
+    "calvisitor-10-105-160-95": 135,
+    "airbears2-10-142-110-255": 79,
+    "calvisitor-10-105-160-237": 50,
+    "airbears2-10-142-108-38": 15,
+    "calvisitor-10-105-162-228": 5,
+    "calvisitor-10-105-162-105": 262,
+    "calvisitor-10-105-163-168": 4,
+    "calvisitor-10-105-161-77": 2,
+    "calvisitor-10-105-160-226": 17,
+    "calvisitor-10-105-162-124": 28,
+    "calvisitor-10-105-160-22": 7,
+    "calvisitor-10-105-163-9": 4,
+    "calvisitor-10-105-160-85": 81,
+    "calvisitor-10-105-160-179": 17,
+    "calvisitor-10-105-162-107": 13,
+    "calvisitor-10-105-162-81": 3,
+    "calvisitor-10-105-161-231": 2,
+    "calvisitor-10-105-162-178": 245,
+    "calvisitor-10-105-161-176": 6
+  },
+  "most_frequent_process": {
+    "name": "kernel",
+    "count": 775
+  },
+  "most_frequent_hostname": {
+    "name": "authorMacBook-Pro",
+    "count": 540
+  },
+  "top_keywords": [
+    {
+      "word": "com",
+      "count": 384
+    },
+    {
+      "word": "apple",
+      "count": 341
+    },
+    {
+      "word": "arpt",
+      "count": 250
+    },
+    {
+      "word": "run",
+      "count": 209
+    },
+    {
+      "word": "start",
+      "count": 188
+    },
+    {
+      "word": "time",
+      "count": 179
+    },
+    {
+      "word": "activity",
+      "count": 178
+    },
+    {
+      "word": "isn",
+      "count": 167
+    },
+    {
+      "word": "but",
+      "count": 167
+    },
+    {
+      "word": "however",
+      "count": 166
+    },
+    {
+      "word": "told",
+      "count": 166
+    },
+    {
+      "word": "evaluate",
+      "count": 166
+    },
+    {
+      "word": "ignoring",
+      "count": 166
+    },
+    {
+      "word": "job",
+      "count": 166
+    },
+    {
+      "word": "seconds",
+      "count": 166
+    },
+    {
+      "word": "scheduler",
+      "count": 166
+    },
+    {
+      "word": "ccfile",
+      "count": 133
+    },
+    {
+      "word": "failed",
+      "count": 126
+    },
+    {
+      "word": "error",
+      "count": 121
+    },
+    {
+      "word": "state",
+      "count": 120
+    }
+  ],
+  "total_lines": 2000,
+  "parsed_lines": 1868,
+  "skipped_lines": 132
+}
